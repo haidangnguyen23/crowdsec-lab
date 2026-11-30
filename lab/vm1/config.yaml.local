@@ -1,0 +1,8 @@
+api:
+  server:
+    listen_uri: 0.0.0.0:8080
+prometheus:
+  enabled: true
+  level: full
+  listen_addr: 0.0.0.0
+  listen_port: 6060

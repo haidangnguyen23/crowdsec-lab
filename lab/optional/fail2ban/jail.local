@@ -1,0 +1,12 @@
+[DEFAULT]
+backend = auto
+banaction = nftables-multiport
+banaction_allports = nftables-allports
+
+[sshd]
+enabled = true
+port = ssh
+logpath = /var/log/auth.log
+maxretry = 5
+findtime = 10
+bantime = 300
